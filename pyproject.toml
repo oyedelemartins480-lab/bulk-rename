@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bulk-rename"
+version = "0.1.0"
+description = "Rename hundreds of files at once, with a preview and an undo"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Martins Oyedele" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/oyedelemartins480-lab/bulk-rename"
+
+[project.scripts]
+bulk-rename = "bulk_rename.cli:main"
+
+[tool.setuptools]
+packages = ["bulk_rename"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
